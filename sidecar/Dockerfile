@@ -3,7 +3,7 @@
 # What decides detection is pinned (the base image by digest, every Python package by
 # hash, the model by commit), so a rebuild detects the same. Only the public suffix list
 # below is fetched as it stands at build time. The image is for linux/amd64.
-FROM python:3.12-slim@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b
+FROM python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
 
 ENV PIP_NO_CACHE_DIR=1 \
     PIP_DISABLE_PIP_VERSION_CHECK=1 \
